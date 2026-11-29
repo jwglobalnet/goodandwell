@@ -212,11 +212,11 @@
         }
       ],
       "markets": {
-        "en": "France, Israel, Japan, Vietnam [확인 필요: 2021년 자료 기준]",
-        "ja": "フランス、イスラエル、日本、ベトナム [확인 필요: 2021년 자료 기준]",
-        "ko": "프랑스, 이스라엘, 일본, 베트남 [확인 필요: 2021년 자료 기준]",
-        "zh": "法国、以色列、日本、越南 [확인 필요: 2021년 자료 기준]",
-        "fr": "France, Israël, Japon, Vietnam [확인 필요: 2021년 자료 기준]"
+        "en": "France, Israel, Japan, Vietnam, Australia",
+        "fr": "France, Israël, Japon, Vietnam, Australie",
+        "ja": "フランス、イスラエル、日本、ベトナム、オーストラリア",
+        "ko": "프랑스, 이스라엘, 일본, 베트남, 호주",
+        "zh": "法国、以色列、日本、越南、澳大利亚"
       },
       "specSheet": null,
       "features": {
@@ -413,11 +413,11 @@
         "zh": "配米饭 · 饭团、三角紫菜包饭 · 零食 · 下酒菜"
       },
       "markets": {
-        "en": "Japan, Mongolia, Australia, USA, Vietnam [확인 필요: 2021년 자료 기준]",
-        "ja": "日本、モンゴル、オーストラリア、アメリカ、ベトナム [확인 필요: 2021년 자료 기준]",
-        "ko": "일본, 몽골, 호주, 미국, 베트남 [확인 필요: 2021년 자료 기준]",
-        "zh": "日本、蒙古、澳大利亚、美国、越南 [확인 필요: 2021년 자료 기준]",
-        "fr": "Japon, Mongolie, Australie, États-Unis, Vietnam [확인 필요: 2021년 자료 기준]"
+        "en": "Japan, Mongolia, Australia, USA, Vietnam, Hong Kong, Taiwan",
+        "fr": "Japon, Mongolie, Australie, États-Unis, Vietnam, Hong Kong, Taïwan",
+        "ja": "日本、モンゴル、オーストラリア、アメリカ、ベトナム、香港、台湾",
+        "ko": "일본, 몽골, 호주, 미국, 베트남, 홍콩, 대만",
+        "zh": "日本、蒙古、澳大利亚、美国、越南等"
       },
       "images": [
         "catalog-2026/seasoned-3p.jpg",
@@ -703,11 +703,11 @@
         "fr": "Avec du riz · Gimbap et onigiri · Sur udon, ramen, porridge de riz et soupes"
       },
       "markets": {
-        "en": "Japan, Australia, Vietnam [확인 필요: 2021년 자료 기준]",
-        "ja": "日本、オーストラリア、ベトナム [확인 필요: 2021년 자료 기준]",
-        "ko": "일본, 호주, 베트남 [확인 필요: 2021년 자료 기준]",
-        "zh": "日本、澳大利亚、越南 [확인 필요: 2021년 자료 기준]",
-        "fr": "Japon, Australie, Vietnam [확인 필요: 2021년 자료 기준]"
+        "en": "Japan, Australia, Vietnam, Hong Kong",
+        "fr": "Japon, Australie, Vietnam, Hong Kong",
+        "ja": "日本、オーストラリア、ベトナム、香港",
+        "ko": "일본, 호주, 베트남, 홍콩",
+        "zh": "日本、澳大利亚、越南等"
       },
       "images": [
         "catalog-2026/doljaban.jpg"

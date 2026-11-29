@@ -104,7 +104,7 @@ const en = {
     ],
     facts: [
       { k: 'Minimum order', v: '[확인 필요: MOQ]' },
-      { k: 'Lead time', v: '[확인 필요: 납기]' },
+      { k: 'Lead time', v: '30–40 days after order confirmation' },
       { k: 'Monthly capacity', v: '[확인 필요: 월 생산 능력]' },
     ],
   },
@@ -226,7 +226,7 @@ const en = {
     lead: 'An export-focused seaweed manufacturer in Icheon, Korea, trading as Good&Well since 2007.',
     intro: [
       'Jaewon Global Net was founded in October 2007 and completed its own factory in Icheon, Gyeonggi-do, in May 2012. We make roasted seaweed, seasoned seaweed and seaweed flakes, and more than 90% of what we sell goes abroad.',
-      'Japan is our main market. Our products have also been shipped to Europe, Israel, Taiwan, the United States, Australia, Vietnam and Mongolia. [확인 필요: 현재 거래국]',
+      'Japan is our main market. Our products also go to Europe, Israel, Taiwan, Hong Kong, the United States, Australia, Vietnam and Mongolia.',
       'Behind the Good&Well name is a simple idea we have kept since the start: good raw materials, good facilities and know-how make good products.',
     ],
     factsTitle: 'Company',
@@ -235,7 +235,7 @@ const en = {
       { k: 'Founded', v: 'October 2007' },
       { k: 'Factory', v: 'Icheon, Gyeonggi-do (completed May 2012)' },
       { k: 'Products', v: 'Roasted seaweed, seasoned seaweed, seaweed flakes' },
-      { k: 'Employees', v: '[확인 필요: 직원 수]' },
+      { k: 'Employees', v: '19 (office 3, production 16)' },
     ],
     historyTitle: 'History',
     history: [
@@ -336,7 +336,7 @@ const ja: Dict = {
     ],
     facts: [
       { k: '最小ロット', v: '[확인 필요: MOQ]' },
-      { k: '納期', v: '[확인 필요: 납기]' },
+      { k: '納期', v: 'ご発注確定後30〜40日' },
       { k: '月間生産能力', v: '[확인 필요: 월 생산 능력]' },
     ],
   },
@@ -450,7 +450,7 @@ const ja: Dict = {
     lead: '2007年創業。韓国・利川で海苔を製造し、Good&Wellブランドで世界へお届けしています。',
     intro: [
       '宰源グローバルネットは2007年10月に創業し、2012年5月に京畿道利川市に自社工場を竣工しました。焼き海苔、味付け海苔、ふりかけ海苔を製造しており、売上の9割以上が輸出です。',
-      '主な輸出先は日本です。このほか、ヨーロッパ、イスラエル、台湾、アメリカ、オーストラリア、ベトナム、モンゴルへの出荷実績がございます。[확인 필요: 현재 거래국]',
+      '主な輸出先は日本です。このほか、ヨーロッパ、イスラエル、台湾、香港、アメリカ、オーストラリア、ベトナム、モンゴルへも出荷しております。',
       'Good&Wellという名前には、良い原料と良い設備、そしてノウハウで良い製品をつくるという、創業以来の考えが込められています。',
     ],
     factsTitle: '会社概要',
@@ -459,7 +459,7 @@ const ja: Dict = {
       { k: '設立', v: '2007年10月' },
       { k: '工場', v: '京畿道利川市(2012年5月竣工)' },
       { k: '製品', v: '焼き海苔、味付け海苔、ふりかけ海苔' },
-      { k: '従業員数', v: '[확인 필요: 직원 수]' },
+      { k: '従業員数', v: '19名(事務3名・生産16名)' },
     ],
     historyTitle: '沿革',
     history: [
@@ -557,7 +557,7 @@ const ko: Dict = {
     ],
     facts: [
       { k: '최소 주문량', v: '[확인 필요: MOQ]' },
-      { k: '납기', v: '[확인 필요: 납기]' },
+      { k: '납기', v: '발주 확정 후 30~40일' },
       { k: '월 생산 능력', v: '[확인 필요: 월 생산 능력]' },
     ],
   },
@@ -671,7 +671,7 @@ const ko: Dict = {
     lead: '2007년 설립. 이천에서 김을 만들어 Good&Well 브랜드로 해외에 보냅니다.',
     intro: [
       '재원글로벌넷은 2007년 10월에 설립해 2012년 5월 경기도 이천에 공장을 준공했습니다. 구운김, 조미김, 김자반을 만들며, 매출의 90% 이상이 수출입니다.',
-      '주력 시장은 일본이고, 유럽, 이스라엘, 대만, 미국, 호주, 베트남, 몽골에도 제품을 보내 왔습니다. [확인 필요: 현재 거래국]',
+      '주력 시장은 일본이고, 유럽, 이스라엘, 대만, 홍콩, 미국, 호주, 베트남, 몽골에도 제품을 보내고 있습니다.',
       'Good&Well이라는 이름에는 좋은 원료와 좋은 설비, 노하우로 좋은 제품을 만든다는, 설립 때부터의 생각이 담겨 있습니다.',
     ],
     factsTitle: '회사 개요',
@@ -680,7 +680,7 @@ const ko: Dict = {
       { k: '설립', v: '2007년 10월' },
       { k: '공장', v: '경기도 이천시 (2012년 5월 준공)' },
       { k: '제품', v: '구운김, 조미김, 김자반' },
-      { k: '직원 수', v: '[확인 필요: 직원 수]' },
+      { k: '직원 수', v: '19명 (사무 3, 생산 16)' },
     ],
     historyTitle: '연혁',
     history: [
@@ -777,7 +777,7 @@ const zh: Dict = {
     ],
     facts: [
       { k: '最小起订量', v: '[확인 필요: MOQ]' },
-      { k: '交货期', v: '[확인 필요: 납기]' },
+      { k: '交货期', v: '订单确认后30–40天' },
       { k: '月产能', v: '[확인 필요: 월 생산 능력]' },
     ],
   },
@@ -891,7 +891,7 @@ const zh: Dict = {
     lead: '2007年创立，在韩国利川生产紫菜，以 Good&Well 品牌销往海外。',
     intro: [
       '宰源 Global Net 于2007年10月创立，2012年5月在京畿道利川市建成自有工厂。主要生产烤紫菜、调味海苔和海苔碎，出口占销售额90%以上。',
-      '主要市场为日本，产品也曾出口至欧洲、以色列、美国、澳大利亚、越南和蒙古等地。[확인 필요: 현재 거래국]',
+      '主要市场为日本，产品也出口至欧洲、以色列、美国、澳大利亚、越南和蒙古等地。',
       'Good&Well 这个名字代表着我们创立以来的理念：用好的原料、好的设备和经验，做出好的产品。',
     ],
     factsTitle: '公司概况',
@@ -900,7 +900,7 @@ const zh: Dict = {
       { k: '创立', v: '2007年10月' },
       { k: '工厂', v: '韩国京畿道利川市（2012年5月竣工）' },
       { k: '产品', v: '烤紫菜、调味海苔、海苔碎' },
-      { k: '员工人数', v: '[확인 필요: 직원 수]' },
+      { k: '员工人数', v: '19人（办公3人、生产16人）' },
     ],
     historyTitle: '发展历程',
     history: [
@@ -999,7 +999,7 @@ const fr: Dict = {
     ],
     facts: [
       { k: 'Commande minimum', v: '[확인 필요: MOQ]' },
-      { k: 'Délai', v: '[확인 필요: 납기]' },
+      { k: 'Délai', v: '30 à 40 jours après confirmation de commande' },
       { k: 'Capacité mensuelle', v: '[확인 필요: 월 생산 능력]' },
     ],
   },
@@ -1113,7 +1113,7 @@ const fr: Dict = {
     lead: 'Fabricant coréen d’algues tourné vers l’export, sous la marque Good&Well depuis 2007.',
     intro: [
       'Jaewon Global Net a été fondée en octobre 2007 et a achevé sa propre usine à Icheon (province de Gyeonggi) en mai 2012. Nous fabriquons de la nori grillée, des algues assaisonnées et des paillettes d’algues ; plus de 90 % de nos ventes se font à l’export.',
-      'Le Japon est notre principal marché. Nos produits ont aussi été expédiés en Europe, en Israël, à Taïwan, aux États-Unis, en Australie, au Vietnam et en Mongolie. [확인 필요: 현재 거래국]',
+      'Le Japon est notre principal marché. Nos produits partent aussi vers l’Europe, Israël, Taïwan, Hong Kong, les États-Unis, l’Australie, le Vietnam et la Mongolie.',
       'Derrière le nom Good&Well, une idée simple que nous gardons depuis le début : de bonnes matières premières, de bons équipements et un vrai savoir-faire font de bons produits.',
     ],
     factsTitle: 'Société',
@@ -1122,7 +1122,7 @@ const fr: Dict = {
       { k: 'Fondation', v: 'Octobre 2007' },
       { k: 'Usine', v: 'Icheon, Gyeonggi (achevée en mai 2012)' },
       { k: 'Produits', v: 'Nori grillée, algues assaisonnées, paillettes d’algues' },
-      { k: 'Effectif', v: '[확인 필요: 직원 수]' },
+      { k: 'Effectif', v: '19 (bureau 3, production 16)' },
     ],
     historyTitle: 'Historique',
     history: [
