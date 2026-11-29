@@ -71,7 +71,7 @@ const brandLogo: Record<string, string> = {
   <section class="py-12 sm:py-16" aria-labelledby="brands-title">
     <div class="container-x">
       <SectionHead id="brands-title" title={a.brandsTitle} />
-      <ul class="mt-8 grid gap-5 md:grid-cols-3">
+      <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {a.brands.map((b) => (
           <li class="flex flex-col rounded-lg border border-line bg-card">
             {brandLogo[b.name] ? (

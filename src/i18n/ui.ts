@@ -254,6 +254,7 @@ const en = {
     brands: [
       { name: 'Good&Well', sub: '굿앤웰', body: 'Our company brand: good products made well, from good raw materials and know-how in a well-managed factory.' },
       { name: 'seaVege', sub: 'by JAEWON global net', body: 'Our brand for roasted seaweed and seaweed flakes, packed for export markets.' },
+      { name: 'Seowooryeong', sub: '서우령 · 瑞遇昤', body: 'The name means "good things meet and shine". Traditional West Sea laver seasoned with sesame oil, perilla oil and bamboo salt, roasted in a far-infrared kiln.' },
       { name: 'HaoQHaoP', sub: '하오큐하오피 · 好质好价', body: 'Good quality at a good price: everyday seaweed products at a competitive price.' },
     ],
     logoPending: '[확인 필요: 로고 원본]',
@@ -478,6 +479,7 @@ const ja: Dict = {
     brands: [
       { name: 'Good&Well', sub: 'グッド&ウェル', body: '当社のブランドです。よく管理された工場で、良い原料とノウハウでつくる良い製品という意味を込めています。' },
       { name: 'seaVege', sub: 'シーベジ', body: '焼き海苔とふりかけ海苔の輸出向けブランドです。' },
+      { name: '瑞遇昤', sub: 'ソウリョン', body: '「優れたものが出会って輝く」という意味の名前です。西海の在来海苔にごま油、えごま油、竹塩を加え、遠赤外線の窯で焼き上げます。[확인 필요: 현재 원재료]' },
       { name: 'HaoQHaoP', sub: '好质好价', body: '良い品質を良い価格で。手頃な価格でお届けする海苔のブランドです。' },
     ],
     logoPending: '[확인 필요: 로고 원본]',
@@ -699,6 +701,7 @@ const ko: Dict = {
     brands: [
       { name: 'Good&Well', sub: '굿앤웰', body: '회사 대표 브랜드입니다. 잘 관리된 공장에서 좋은 원료와 노하우로 잘 만든 좋은 제품이라는 뜻입니다.' },
       { name: 'seaVege', sub: '씨베지', body: '구운김과 김자반을 수출용으로 담은 브랜드입니다.' },
+      { name: '서우령', sub: '瑞遇昤', body: '"좋은 것들이 만나 빛난다"는 뜻입니다. 서해 재래김에 참기름, 들기름, 죽염을 더해 원적외선 가마에서 굽습니다.' },
       { name: 'HaoQHaoP', sub: '하오큐하오피 · 好质好价', body: '좋은 품질을 좋은 가격에. 합리적인 가격의 김 브랜드입니다.' },
     ],
     logoPending: '[확인 필요: 로고 원본]',
@@ -919,6 +922,7 @@ const zh: Dict = {
     brands: [
       { name: 'Good&Well', sub: '굿앤웰', body: '公司主品牌，意为在管理良好的工厂里，用好原料和经验精心制作的好产品。' },
       { name: 'seaVege', sub: 'by JAEWON global net', body: '烤紫菜及海苔碎的出口品牌。' },
+      { name: '瑞遇昤', sub: 'Seowooryeong', body: '意为"美好的事物相遇，更加闪耀"。以西海传统紫菜加入芝麻油、苏子油和竹盐，在远红外线窑中烤制。[확인 필요: 현재 원재료]' },
       { name: 'HaoQHaoP', sub: '好质好价', body: '好品质，好价格。价格实惠的紫菜品牌。' },
     ],
     logoPending: '[확인 필요: 로고 원본]',
@@ -1141,6 +1145,7 @@ const fr: Dict = {
     brands: [
       { name: 'Good&Well', sub: '굿앤웰', body: 'Notre marque principale : de bons produits bien faits, à partir de bonnes matières premières et d’un savoir-faire maîtrisé, dans une usine bien gérée.' },
       { name: 'seaVege', sub: 'by JAEWON global net', body: 'Notre marque de nori grillée et de paillettes d’algues, conditionnées pour l’export.' },
+      { name: 'Seowooryeong', sub: '서우령 · 瑞遇昤', body: 'Son nom signifie « les bonnes choses se rencontrent et brillent ». Algue traditionnelle de la mer de l’Ouest assaisonnée à l’huile de sésame, à l’huile de périlla et au sel de bambou, grillée au four à infrarouge lointain.' },
       { name: 'HaoQHaoP', sub: '好质好价', body: 'Bonne qualité, bon prix : des algues du quotidien à un prix compétitif.' },
     ],
     logoPending: '[확인 필요: 로고 원본]',
@@ -1198,5 +1203,5 @@ export const company = {
   contactMobile: '+82-10-3210-2101',
   // Personal address for now; replace with the company-domain address when it is issued.
   contactEmail: 'suhyun@ik.me',
-  brands: ['Good&Well', 'seaVege', 'HaoQHaoP'],
+  brands: ['Good&Well', 'seaVege', '서우령 瑞遇昤', 'HaoQHaoP'],
 };
