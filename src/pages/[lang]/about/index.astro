@@ -12,7 +12,11 @@ const lang = Astro.params.lang as Lang;
 const s = t(lang);
 const a = s.aboutPage;
 // Logos converted from the company's Illustrator originals. Other brand logos are still to come.
-const brandLogo: Record<string, string> = { 'Good&Well': '/brand/goodandwell.svg' };
+const brandLogo: Record<string, string> = {
+  'Good&Well': '/brand/goodandwell.svg',
+  seaVege: '/brand/seavege.svg',
+  HaoQHaoP: '/brand/haoqhaop.svg',
+};
 ---
 <Base lang={lang} title={`${s.meta.about} | Good&Well`} description={s.meta.aboutDescription} path="about/">
   <section class="border-b border-line bg-card">
