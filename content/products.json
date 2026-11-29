@@ -42,8 +42,20 @@
             "zh": "全张 10张",
             "fr": "Feuille entière, 10 feuilles"
           },
-          "sheetSize": "[확인 필요: 약 19×21cm]",
-          "netWeight": null,
+          "sheetSize": {
+            "en": "19 × 21 cm",
+            "fr": "19 × 21 cm",
+            "ja": "19×21cm",
+            "ko": "19×21cm",
+            "zh": "19×21厘米"
+          },
+          "netWeight": {
+            "en": "20 g",
+            "fr": "20 g",
+            "ja": "20g",
+            "ko": "20g",
+            "zh": "20克"
+          },
           "perCarton": {
             "en": "50 packs",
             "ja": "50袋",
@@ -53,10 +65,10 @@
           },
           "containerLoad": {
             "en": "20ft: 1,154 cartons",
+            "fr": "20 pieds : 1 154 cartons",
             "ja": "20ft：1,154ケース",
             "ko": "20ft: 1,154박스",
-            "zh": "20尺柜：1,154箱",
-            "fr": "20 pieds : 1 154 cartons"
+            "zh": "20尺柜：1,154箱"
           },
           "shelfLife": {
             "en": "12 months from manufacture",
@@ -74,8 +86,20 @@
             "zh": "全张 50张",
             "fr": "Feuille entière, 50 feuilles"
           },
-          "sheetSize": "[확인 필요: 약 19×21cm]",
-          "netWeight": null,
+          "sheetSize": {
+            "en": "19 × 21 cm",
+            "fr": "19 × 21 cm",
+            "ja": "19×21cm",
+            "ko": "19×21cm",
+            "zh": "19×21厘米"
+          },
+          "netWeight": {
+            "en": "115 g",
+            "fr": "115 g",
+            "ja": "115g",
+            "ko": "115g",
+            "zh": "115克"
+          },
           "perCarton": {
             "en": "20 packs",
             "ja": "20袋",
@@ -83,7 +107,13 @@
             "zh": "20袋",
             "fr": "20 sachets"
           },
-          "containerLoad": null,
+          "containerLoad": {
+            "en": "20ft: 1,264 cartons",
+            "fr": "20 pieds : 1 264 cartons",
+            "ja": "20ft：1,264ケース",
+            "ko": "20ft: 1,264박스",
+            "zh": "20尺柜：1,264箱"
+          },
           "shelfLife": {
             "en": "12 months from manufacture",
             "ja": "製造日より12か月",
@@ -100,8 +130,20 @@
             "zh": "全张 100张",
             "fr": "Feuille entière, 100 feuilles"
           },
-          "sheetSize": "[확인 필요: 약 19×21cm]",
-          "netWeight": null,
+          "sheetSize": {
+            "en": "19 × 21 cm",
+            "fr": "19 × 21 cm",
+            "ja": "19×21cm",
+            "ko": "19×21cm",
+            "zh": "19×21厘米"
+          },
+          "netWeight": {
+            "en": "230 g",
+            "fr": "230 g",
+            "ja": "230g",
+            "ko": "230g",
+            "zh": "230克"
+          },
           "perCarton": {
             "en": "10 packs",
             "ja": "10袋",
@@ -109,7 +151,13 @@
             "zh": "10袋",
             "fr": "10 sachets"
           },
-          "containerLoad": null,
+          "containerLoad": {
+            "en": "20ft: 1,264 cartons",
+            "fr": "20 pieds : 1 264 cartons",
+            "ja": "20ft：1,264ケース",
+            "ko": "20ft: 1,264박스",
+            "zh": "20尺柜：1,264箱"
+          },
           "shelfLife": {
             "en": "12 months from manufacture",
             "ja": "製造日より12か月",
@@ -120,17 +168,47 @@
         },
         {
           "label": {
-            "en": "Half sheet [확인 필요: 반장 생산 여부]",
-            "ja": "半切 [확인 필요: 반장 생산 여부]",
-            "ko": "반장 [확인 필요: 반장 생산 여부]",
-            "zh": "半张 [확인 필요: 반장 생산 여부]",
-            "fr": "Demi-feuille [확인 필요: 반장 생산 여부]"
+            "en": "Half sheet",
+            "fr": "Demi-feuille",
+            "ja": "半切",
+            "ko": "반장",
+            "zh": "半张"
           },
-          "sheetSize": "[확인 필요: 약 19×10.5cm]",
-          "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
+          "sheetSize": {
+            "en": "19 × 10.5 cm",
+            "fr": "19 × 10,5 cm",
+            "ja": "19×10.5cm",
+            "ko": "19×10.5cm",
+            "zh": "19×10.5厘米"
+          },
+          "netWeight": {
+            "en": "115 g",
+            "fr": "115 g",
+            "ja": "115g",
+            "ko": "115g",
+            "zh": "115克"
+          },
+          "perCarton": {
+            "en": "20 packs",
+            "fr": "20 sachets",
+            "ja": "20袋",
+            "ko": "20봉",
+            "zh": "20袋"
+          },
+          "containerLoad": {
+            "en": "20ft: 1,264 cartons",
+            "fr": "20 pieds : 1 264 cartons",
+            "ja": "20ft：1,264ケース",
+            "ko": "20ft: 1,264박스",
+            "zh": "20尺柜：1,264箱"
+          },
+          "shelfLife": {
+            "en": "12 months from manufacture",
+            "fr": "12 mois à compter de la fabrication",
+            "ja": "製造日より12か月",
+            "ko": "제조일로부터 12개월",
+            "zh": "自生产之日起12个月"
+          }
         }
       ],
       "markets": {
@@ -145,31 +223,31 @@
         "en": [
           "Laver only. No oil, no salt.",
           "Roasted in a far-infrared kiln at high temperature for a crisp sheet.",
-          "Full sheets packed in 10, 50 or 100 sheets, or to your count.",
+          "Full sheets in 10, 50 or 100 sheets, and half sheets.",
           "Available under your own label."
         ],
         "ja": [
           "原材料は海苔のみ。油も塩も使っていません。",
           "遠赤外線の高温窯で焼き上げ、パリッとした食感に仕上げています。",
-          "全形10枚・50枚・100枚のほか、ご希望の枚数で包装いたします。",
+          "全形10枚・50枚・100枚のほか、半切もございます。",
           "お客さまのブランドでの製造も承ります。"
         ],
         "ko": [
           "원재료는 김뿐입니다. 기름도 소금도 쓰지 않습니다.",
           "원적외선 고온 가마에서 구워 바삭합니다.",
-          "전장 10매·50매·100매, 또는 원하는 매수로 포장합니다.",
+          "전장 10매·50매·100매와 반장을 생산합니다.",
           "바이어 브랜드로도 생산합니다."
         ],
         "zh": [
           "原料只有紫菜，不加油、不加盐。",
           "远红外线高温窑烤制，口感酥脆。",
-          "全张10张、50张、100张装，也可按要求定制张数。",
+          "提供全张10张、50张、100张装及半张规格。",
           "可按客户品牌贴牌生产。"
         ],
         "fr": [
           "Uniquement des algues. Sans huile, sans sel.",
           "Grillée au four à infrarouge lointain à haute température pour une feuille croustillante.",
-          "Feuilles entières par 10, 50 ou 100, ou au nombre souhaité.",
+          "Feuilles entières par 10, 50 ou 100, et demi-feuilles.",
           "Disponible sous votre propre marque."
         ]
       },
@@ -194,8 +272,20 @@
         "zh": "原藻产自韩国南部海岸（釜山、莞岛、南海），在利川工厂烤制",
         "fr": "Algues de Busan, Wando et Namhae (côte sud de la Corée), grillées à Icheon"
       },
-      "storage": null,
-      "packaging": null
+      "storage": {
+        "en": "Store in a cool, dry place away from direct sunlight and humidity.",
+        "fr": "À conserver dans un endroit frais et sec, à l’abri de la lumière directe du soleil et de l’humidité.",
+        "ja": "直射日光と高温多湿を避け、涼しく乾燥した場所で保存してください。",
+        "ko": "직사광선과 습기를 피해 서늘하고 건조한 곳에 보관",
+        "zh": "避免阳光直射及潮湿，存放于阴凉干燥处。"
+      },
+      "packaging": {
+        "en": "10 sheets: aluminium pouch · 50 and 100 sheets: zip pouch · Outer: carton box",
+        "fr": "10 feuilles : sachet aluminium · 50 et 100 feuilles : sachet zippé · Suremballage : carton",
+        "ja": "10枚：アルミ袋・50枚/100枚：チャック袋・外装：段ボール",
+        "ko": "10매: 알루미늄 봉투 · 50·100매: 지퍼백 · 외포장: 카톤 박스",
+        "zh": "10张：铝箔袋 · 50张/100张：自封袋 · 外包装：纸箱"
+      }
     },
     {
       "id": "seasoned-snack",
@@ -241,9 +331,27 @@
             "ko": "1봉 3g / 3.5g / 4g / 4.5g / 5g",
             "zh": "每小包 3g / 3.5g / 4g / 4.5g / 5g"
           },
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
+          "perCarton": {
+            "en": "48 packs",
+            "fr": "48 sachets",
+            "ja": "48袋",
+            "ko": "48봉",
+            "zh": "48袋"
+          },
+          "containerLoad": {
+            "en": "1,385 cartons [확인 필요: 컨테이너 종류]",
+            "fr": "1 385 cartons [확인 필요: 컨테이너 종류]",
+            "ja": "1,385ケース [확인 필요: 컨테이너 종류]",
+            "ko": "1,385박스 [확인 필요: 컨테이너 종류]",
+            "zh": "1,385箱 [확인 필요: 컨테이너 종류]"
+          },
+          "shelfLife": {
+            "en": "12 months from manufacture",
+            "fr": "12 mois à compter de la fabrication",
+            "ja": "製造日より12か月",
+            "ko": "제조일로부터 12개월",
+            "zh": "自生产之日起12个月"
+          }
         },
         {
           "label": {
@@ -260,13 +368,19 @@
             "ko": "1봉 3g / 3.5g / 4g / 4.5g / 5g",
             "zh": "每小包 3g / 3.5g / 4g / 4.5g / 5g"
           },
-          "perCarton": "[확인 필요: 12봉 묶음 × 12]",
+          "perCarton": {
+            "en": "12 bundles of 12 packs",
+            "fr": "12 lots de 12 sachets",
+            "ja": "12袋入×12",
+            "ko": "12봉 묶음 × 12",
+            "zh": "12包装×12"
+          },
           "containerLoad": {
-            "en": "40ft: 1,448 cartons",
-            "ja": "40ft：1,448ケース",
-            "ko": "40ft: 1,448박스",
-            "zh": "40尺柜：1,448箱",
-            "fr": "40 pieds : 1 448 cartons"
+            "en": "40ft HC: 1,448 cartons",
+            "fr": "40 pieds HC : 1 448 cartons",
+            "ja": "40ft HC：1,448ケース",
+            "ko": "40ft HC: 1,448박스",
+            "zh": "40尺高柜：1,448箱"
           },
           "shelfLife": {
             "en": "12 months from manufacture",
@@ -316,32 +430,50 @@
       "priority": 3,
       "status": "active",
       "name": {
-        "en": "Full-size Seasoned Seaweed (Jaerae-gim, Dol-gim)",
-        "ja": "味付け海苔 全形(在来海苔・岩海苔)",
-        "ko": "전장 조미김 (재래김, 돌김)",
-        "zh": "整张调味海苔（传统紫菜、岩紫菜）",
-        "fr": "Algues assaisonnées en feuilles entières (Jaerae-gim, Dol-gim)"
+        "en": "Full-size Seasoned Rock Laver (Dol-gim)",
+        "fr": "Algue de roche assaisonnée en feuilles entières (Dol-gim)",
+        "ja": "岩海苔 全形 味付け",
+        "ko": "전장 돌김 (조미)",
+        "zh": "整张调味岩紫菜（石紫菜）"
       },
       "tagline": {
-        "en": "Full sheets of traditional laver and rock laver, seasoned and roasted.",
-        "ja": "在来海苔と岩海苔の全形を味付けして焼き上げました。",
-        "ko": "재래김과 돌김 전장을 조미해 구웠습니다.",
-        "zh": "传统紫菜和岩紫菜整张调味烤制。",
-        "fr": "Feuilles entières d’algue traditionnelle et d’algue de roche, assaisonnées et grillées."
+        "en": "Full sheets of rock laver, seasoned and roasted.",
+        "fr": "Feuilles entières d’algue de roche, assaisonnées et grillées.",
+        "ja": "岩海苔の全形を味付けして焼き上げました。",
+        "ko": "돌김 전장을 조미해 구웠습니다.",
+        "zh": "整张岩紫菜调味烤制。"
       },
       "variants": [
         {
           "label": {
-            "en": "[확인 필요: 매수]",
-            "ja": "[확인 필요: 매수]",
-            "ko": "[확인 필요: 매수]",
-            "zh": "[확인 필요: 매수]",
-            "fr": "[확인 필요: 매수]"
+            "en": "Full sheet, 5 sheets",
+            "fr": "Feuille entière, 5 feuilles",
+            "ja": "全形 5枚",
+            "ko": "전장 5매",
+            "zh": "全张 5张"
           },
           "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
+          "perCarton": {
+            "en": "30 packs",
+            "fr": "30 sachets",
+            "ja": "30袋",
+            "ko": "30봉",
+            "zh": "30袋"
+          },
+          "containerLoad": {
+            "en": "40ft HC: 2,800 cartons",
+            "fr": "40 pieds HC : 2 800 cartons",
+            "ja": "40ft HC：2,800ケース",
+            "ko": "40ft HC: 2,800박스",
+            "zh": "40尺高柜：2,800箱"
+          },
+          "shelfLife": {
+            "en": "12 months from manufacture",
+            "fr": "12 mois à compter de la fabrication",
+            "ja": "製造日より12か月",
+            "ko": "제조일로부터 12개월",
+            "zh": "自生产之日起12个月"
+          }
         }
       ],
       "images": [
@@ -483,11 +615,11 @@
             "fr": "30 sachets"
           },
           "containerLoad": {
-            "en": "20ft: 810 / 40ft: 1,847 cartons",
-            "ja": "20ft：810 / 40ft：1,847ケース",
-            "ko": "20ft: 810 / 40ft: 1,847박스",
-            "zh": "20尺柜：810箱 / 40尺柜：1,847箱",
-            "fr": "20 pieds : 810 / 40 pieds : 1 847 cartons"
+            "en": "20ft: 840 / 40ft HC: 1,847 cartons",
+            "fr": "20 pieds : 840 / 40 pieds HC : 1 847 cartons",
+            "ja": "20ft：840 / 40ft HC：1,847ケース",
+            "ko": "20ft: 840 / 40ft HC: 1,847박스",
+            "zh": "20尺柜：840箱 / 40尺高柜：1,847箱"
           },
           "shelfLife": {
             "en": "12 months from manufacture",
@@ -512,8 +644,20 @@
             "ko": "500g",
             "zh": "500克"
           },
-          "perCarton": null,
-          "containerLoad": null,
+          "perCarton": {
+            "en": "—",
+            "fr": "—",
+            "ja": "—",
+            "ko": "—",
+            "zh": "—"
+          },
+          "containerLoad": {
+            "en": "Same as 50 g",
+            "fr": "Identique au 50 g",
+            "ja": "50gと同じ",
+            "ko": "50g와 동일",
+            "zh": "同50克"
+          },
           "shelfLife": {
             "en": "12 months from manufacture",
             "fr": "12 mois à compter de la fabrication",
@@ -574,21 +718,21 @@
       "priority": 4.5,
       "status": "active",
       "images": [
-        "catalog-2026/kimchi-buldak.jpg"
+        "catalog-2026/kimchi.jpg"
       ],
       "name": {
-        "en": "Kimchi & Buldak Flavor Seaweed Snacks",
-        "fr": "Snacks d’algues saveur kimchi et buldak",
-        "ja": "海苔スナック(キムチ味・ブルダック味)",
-        "ko": "김치맛·불닭맛 김",
-        "zh": "海苔零食（泡菜味、火鸡味）"
+        "en": "Kimchi Flavor Seaweed Snack",
+        "fr": "Snack d’algues saveur kimchi",
+        "ja": "キムチ味 海苔スナック",
+        "ko": "김치맛 김",
+        "zh": "泡菜味海苔零食"
       },
       "tagline": {
-        "en": "Roasted seaweed snacks with a spicy kimchi or buldak (fire chicken) flavour.",
-        "fr": "Snacks d’algues grillées aux saveurs épicées de kimchi ou de buldak (poulet piquant).",
-        "ja": "キムチ味とブルダック(激辛チキン)味の海苔スナックです。",
-        "ko": "매콤한 김치맛과 불닭맛 김 스낵.",
-        "zh": "泡菜味与火鸡味的香辣海苔零食。"
+        "en": "Roasted seaweed snack with a spicy kimchi flavour.",
+        "fr": "Snack d’algues grillées à la saveur épicée de kimchi.",
+        "ja": "ピリ辛のキムチ味の海苔スナックです。",
+        "ko": "매콤한 김치맛 김 스낵.",
+        "zh": "香辣泡菜味海苔零食。"
       },
       "description": {
         "en": "Made with seaweed from the islands along Busan and Korea's southern coast, roasted in a high-temperature kiln for a crisp texture.",
@@ -630,32 +774,13 @@
           "perCarton": null,
           "containerLoad": null,
           "shelfLife": null
-        },
-        {
-          "label": {
-            "en": "Buldak flavor",
-            "fr": "Saveur buldak",
-            "ja": "ブルダック味",
-            "ko": "불닭맛",
-            "zh": "火鸡味"
-          },
-          "netWeight": {
-            "en": "5 g",
-            "fr": "5 g",
-            "ja": "5g",
-            "ko": "5g",
-            "zh": "5克"
-          },
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
         }
       ]
     },
     {
       "id": "premium-canister",
       "priority": 5,
-      "status": "active",
+      "status": "verify",
       "name": {
         "en": "Premium Seasoned Seaweed in a Can",
         "fr": "Algues assaisonnées premium en boîte",
@@ -737,7 +862,8 @@
           "containerLoad": null,
           "shelfLife": null
         }
-      ]
+      ],
+      "_verify": "2026-11 부장님: 진행하지 않음"
     },
     {
       "id": "cut-wakame",
@@ -791,9 +917,27 @@
             "zh": "40克"
           },
           "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
+          "perCarton": {
+            "en": "70 packs",
+            "fr": "70 sachets",
+            "ja": "70袋",
+            "ko": "70봉",
+            "zh": "70袋"
+          },
+          "containerLoad": {
+            "en": "20ft: 720 cartons",
+            "fr": "20 pieds : 720 cartons",
+            "ja": "20ft：720ケース",
+            "ko": "20ft: 720박스",
+            "zh": "20尺柜：720箱"
+          },
+          "shelfLife": {
+            "en": "12 months from manufacture",
+            "fr": "12 mois à compter de la fabrication",
+            "ja": "製造日より12か月",
+            "ko": "제조일로부터 12개월",
+            "zh": "自生产之日起12个月"
+          }
         },
         {
           "label": {
@@ -926,9 +1070,21 @@
             "zh": "1公斤"
           },
           "netWeight": null,
-          "perCarton": null,
+          "perCarton": {
+            "en": "12 jars",
+            "fr": "12 pots",
+            "ja": "12個",
+            "ko": "12병",
+            "zh": "12瓶"
+          },
           "containerLoad": null,
-          "shelfLife": null
+          "shelfLife": {
+            "en": "24 months",
+            "fr": "24 mois",
+            "ja": "24か月",
+            "ko": "24개월",
+            "zh": "24个月"
+          }
         }
       ]
     }
