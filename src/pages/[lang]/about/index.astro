@@ -16,6 +16,9 @@ const brandLogo: Record<string, string> = {
   'Good&Well': '/brand/goodandwell.svg',
   seaVege: '/brand/seavege.svg',
   HaoQHaoP: '/brand/haoqhaop.svg',
+  Seowooryeong: '/brand/seowooryeong.svg',
+  '瑞遇昤': '/brand/seowooryeong.svg',
+  '서우령': '/brand/seowooryeong.svg',
 };
 ---
 <Base lang={lang} title={`${s.meta.about} | Good&Well`} description={s.meta.aboutDescription} path="about/">
@@ -71,12 +74,12 @@ const brandLogo: Record<string, string> = {
   <section class="py-12 sm:py-16" aria-labelledby="brands-title">
     <div class="container-x">
       <SectionHead id="brands-title" title={a.brandsTitle} />
-      <ul class="mt-8 grid gap-5 md:grid-cols-3">
+      <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {a.brands.map((b) => (
           <li class="flex flex-col rounded-lg border border-line bg-card">
             {brandLogo[b.name] ? (
               <div class="flex aspect-[5/2] items-center justify-center rounded-t-lg border-b border-line bg-card p-6">
-                <img src={brandLogo[b.name]} alt={b.name} class="h-auto max-h-20 w-full max-w-64" loading="lazy" />
+                <img src={brandLogo[b.name]} alt={b.name} class="h-20 w-full max-w-64 object-contain" loading="lazy" />
               </div>
             ) : (
               <div class="flex aspect-[5/2] items-center justify-center rounded-t-lg bg-photo p-4 text-center text-xs">
