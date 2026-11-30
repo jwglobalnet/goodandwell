@@ -34,6 +34,7 @@ const products = defineCollection({
     origin: localized.optional(),
     storage: localized.nullable().optional(),
     packaging: localized.nullable().optional(),
+    moq: localized.optional(),
     flavours: z.array(z.string()).optional(),
     flavoursVerify: z.boolean().optional(),
     variants: z.array(variant).optional(),
