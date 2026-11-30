@@ -22,7 +22,7 @@ const cols = (['sheetSize', 'netWeight', 'perCarton', 'containerLoad', 'shelfLif
       {variants.map((v) => (
         <tr>
           <th scope="row"><Text text={loc(v.label, lang)} /></th>
-          {cols.map((k) => <td><Text text={pick(v[k], lang)} /></td>)}
+          {cols.map((k) => { const val = pick(v[k], lang); return <td>{val ? <Text text={val} /> : <span class="text-muted" aria-label="not applicable">–</span>}</td>; })}
         </tr>
       ))}
     </tbody>

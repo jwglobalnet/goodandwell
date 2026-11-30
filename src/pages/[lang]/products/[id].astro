@@ -89,11 +89,7 @@ const overview = (['ingredients', 'origin', 'storage', 'packaging'] as const)
 
         <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a href={sampleHref} class="btn btn-primary">{p.requestSample}</a>
-          {d.specSheet ? (
-            <a href={d.specSheet} class="btn btn-outline" download>{p.specSheet}</a>
-          ) : (
-            <span class="btn btn-outline" aria-disabled="true">{p.specSheet} <Text text={p.specSheetPending} /></span>
-          )}
+          {d.specSheet && <a href={d.specSheet} class="btn btn-outline" download>{p.specSheet}</a>}
         </div>
       </div>
     </div>
