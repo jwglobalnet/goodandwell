@@ -88,7 +88,7 @@ const en = {
       innerPack: 'Inner packing',
     },
     certTitle: 'Certifications',
-    certValue: 'ISO 9001:2015, FSSC 22000, HACCP',
+    certValue: 'ISO 9001, FSSC 22000, HACCP',
     more: 'See the whole process',
   },
   oem: {
@@ -105,7 +105,7 @@ const en = {
     facts: [
       { k: 'Minimum order', v: 'Seaweed flakes 300 cartons · Seasoned snacks 300–400 cartons · Other products on request' },
       { k: 'Lead time', v: '30–40 days after order confirmation' },
-      { k: 'Monthly capacity', v: '[확인 필요: 월 생산 능력]' },
+      { k: 'Monthly capacity', v: 'Approx. 1.8 million sheets (raw laver processed)' },
     ],
   },
   news: {
@@ -213,7 +213,7 @@ const en = {
     certTitle: 'Certifications',
     certLead: 'Copies are available on request.',
     certs: [
-      { name: 'ISO 9001:2015', note: 'Quality management system', year: '2012', detail: 'Korea Quality Assurance (KQA), No. KQA-Q122708. Scope: manufacture of processed seaweed (dried, roasted and seasoned laver).', valid: '' },
+      { name: 'ISO 9001', note: 'Quality management system', year: '2012', detail: 'Korea Quality Assurance (KQA), No. KQA-Q122708. Scope: manufacture of processed seaweed (dried, roasted and seasoned laver).', valid: '' },
       { name: 'FSSC 22000', note: 'Food safety management system (version 6)', year: '2020', detail: 'EUROCERT, No. 00.20.0060. Scope: roasting and seasoning of roasted seaweed and roasted seasoned seaweed packed in PE/PP.', valid: '' },
       { name: 'HACCP', note: 'Hazard Analysis and Critical Control Points', year: '2020', detail: 'Korea Agency of HACCP Accreditation and Services, No. 2020-3-1332. Product: seasoned laver. Critical control points: roasting, metal detection, camera-based foreign-matter sorting.', valid: '' },
       { name: 'Approved exporter (product-specific)', note: 'Korea Customs Service — origin declarations under trade agreements', year: '2022', detail: '', valid: '' },
@@ -321,7 +321,7 @@ const ja: Dict = {
       innerPack: '個包装',
     },
     certTitle: '認証',
-    certValue: 'ISO 9001:2015、FSSC 22000、HACCP',
+    certValue: 'ISO 9001、FSSC 22000、HACCP',
     more: '製造工程をすべて見る',
   },
   oem: {
@@ -338,7 +338,7 @@ const ja: Dict = {
     facts: [
       { k: '最小ロット', v: 'ドルジャバン 300ケース・味付け海苔 300〜400ケース・その他はご相談ください' },
       { k: '納期', v: 'ご発注確定後30〜40日' },
-      { k: '月間生産能力', v: '[확인 필요: 월 생산 능력]' },
+      { k: '月間生産能力', v: '約180万枚(原料投入ベース)' },
     ],
   },
   news: { eyebrow: 'News', title: 'お知らせ', empty: 'お知らせはまだありません。' },
@@ -438,7 +438,7 @@ const ja: Dict = {
     certTitle: '認証',
     certLead: '認証書の写しはご要望に応じてお送りいたします。',
     certs: [
-      { name: 'ISO 9001:2015', note: '品質マネジメントシステム', year: '2012', detail: '韓国品質保証院(KQA)、認証番号 KQA-Q122708。適用範囲：海藻加工品(乾海苔、焼き海苔、味付け海苔)の製造。', valid: '' },
+      { name: 'ISO 9001', note: '品質マネジメントシステム', year: '2012', detail: '韓国品質保証院(KQA)、認証番号 KQA-Q122708。適用範囲：海藻加工品(乾海苔、焼き海苔、味付け海苔)の製造。', valid: '' },
       { name: 'FSSC 22000', note: '食品安全マネジメントシステム(バージョン6)', year: '2020', detail: 'EUROCERT、登録番号 00.20.0060。適用範囲：PE・PP包装の焼き海苔および味付け海苔の製造(焼き・味付け)。', valid: '' },
       { name: 'HACCP', note: '危害分析重要管理点', year: '2020', detail: '韓国食品安全管理認証院、第2020-3-1332号。品目：味付け海苔。重要管理点：加熱(焼き)、金属探知、画像式異物選別。', valid: '' },
       { name: '品目別原産地認定輸出者', note: '韓国関税庁 — 協定に基づく原産地申告', year: '2022', detail: '', valid: '' },
@@ -543,7 +543,7 @@ const ko: Dict = {
       innerPack: '개별 포장',
     },
     certTitle: '인증',
-    certValue: 'ISO 9001:2015, FSSC 22000, HACCP',
+    certValue: 'ISO 9001, FSSC 22000, HACCP',
     more: '전체 공정 보기',
   },
   oem: {
@@ -560,7 +560,7 @@ const ko: Dict = {
     facts: [
       { k: '최소 주문량', v: '돌자반 300박스 · 도시락김 300~400박스 · 그 외 품목은 상담' },
       { k: '납기', v: '발주 확정 후 30~40일' },
-      { k: '월 생산 능력', v: '[확인 필요: 월 생산 능력]' },
+      { k: '월 생산 능력', v: '약 180만 장 (원초 투입 기준)' },
     ],
   },
   news: { eyebrow: 'News', title: '소식', empty: '아직 소식이 없습니다.' },
@@ -660,7 +660,7 @@ const ko: Dict = {
     certTitle: '인증',
     certLead: '인증서 사본은 요청하시면 보내 드립니다.',
     certs: [
-      { name: 'ISO 9001:2015', note: '품질경영시스템', year: '2012', detail: '한국품질보증원(KQA), 인증번호 KQA-Q122708. 인증범위: 해조류가공품(마른김, 구운김, 조미김) 제조.', valid: '' },
+      { name: 'ISO 9001', note: '품질경영시스템', year: '2012', detail: '한국품질보증원(KQA), 인증번호 KQA-Q122708. 인증범위: 해조류가공품(마른김, 구운김, 조미김) 제조.', valid: '' },
       { name: 'FSSC 22000', note: '식품안전경영시스템 (버전 6)', year: '2020', detail: 'EUROCERT, 등록번호 00.20.0060. 범위: PE·PP 포장 조미김 및 구운김 생산(굽기, 조미).', valid: '' },
       { name: 'HACCP', note: '식품안전관리인증기준', year: '2020', detail: '한국식품안전관리인증원, 제2020-3-1332호. 식품 종류: 조미김. 중요관리점: 가열(구이), 금속검출, 영상이물선별.', valid: '' },
       { name: '품목별 원산지인증수출자', note: '관세청 — 협정에 따른 원산지 증명', year: '2022', detail: '', valid: '' },
@@ -764,7 +764,7 @@ const zh: Dict = {
       innerPack: '内包装',
     },
     certTitle: '认证',
-    certValue: 'ISO 9001:2015、FSSC 22000、HACCP',
+    certValue: 'ISO 9001、FSSC 22000、HACCP',
     more: '查看全部工序',
   },
   oem: {
@@ -781,7 +781,7 @@ const zh: Dict = {
     facts: [
       { k: '最小起订量', v: '海苔碎300箱 · 调味海苔300–400箱 · 其他产品可商议' },
       { k: '交货期', v: '订单确认后30–40天' },
-      { k: '月产能', v: '[확인 필요: 월 생산 능력]' },
+      { k: '月产能', v: '约180万张（按原料投入量计）' },
     ],
   },
   news: { eyebrow: 'News', title: '新闻', empty: '暂无新闻。' },
@@ -881,7 +881,7 @@ const zh: Dict = {
     certTitle: '认证',
     certLead: '如需认证证书副本，请与我们联系。',
     certs: [
-      { name: 'ISO 9001:2015', note: '质量管理体系', year: '2012', detail: '韩国品质保证院（KQA），证书编号 KQA-Q122708。认证范围：海藻加工品（干紫菜、烤紫菜、调味海苔）的生产。', valid: '' },
+      { name: 'ISO 9001', note: '质量管理体系', year: '2012', detail: '韩国品质保证院（KQA），证书编号 KQA-Q122708。认证范围：海藻加工品（干紫菜、烤紫菜、调味海苔）的生产。', valid: '' },
       { name: 'FSSC 22000', note: '食品安全管理体系（第6版）', year: '2020', detail: 'EUROCERT，注册编号 00.20.0060。范围：PE/PP包装的烤紫菜及调味海苔的生产（烤制、调味）。', valid: '' },
       { name: 'HACCP', note: '危害分析与关键控制点', year: '2020', detail: '韩国食品安全管理认证院，第2020-3-1332号。食品类别：调味海苔。关键控制点：加热（烤制）、金属检测、图像异物筛选。', valid: '' },
       { name: '品目别原产地认证出口商', note: '韩国关税厅 — 依据自贸协定出具原产地声明', year: '2022', detail: '', valid: '' },
@@ -987,7 +987,7 @@ const fr: Dict = {
       innerPack: 'Emballage individuel',
     },
     certTitle: 'Certifications',
-    certValue: 'ISO 9001:2015, FSSC 22000, HACCP',
+    certValue: 'ISO 9001, FSSC 22000, HACCP',
     more: 'Voir tout le processus',
   },
   oem: {
@@ -1004,7 +1004,7 @@ const fr: Dict = {
     facts: [
       { k: 'Commande minimum', v: 'Paillettes d’algues 300 cartons · Snacks d’algues 300 à 400 cartons · Autres produits sur demande' },
       { k: 'Délai', v: '30 à 40 jours après confirmation de commande' },
-      { k: 'Capacité mensuelle', v: '[확인 필요: 월 생산 능력]' },
+      { k: 'Capacité mensuelle', v: 'Environ 1,8 million de feuilles (algues brutes transformées)' },
     ],
   },
   news: { eyebrow: 'Actualités', title: 'Actualités', empty: 'Aucune actualité pour le moment.' },
@@ -1104,7 +1104,7 @@ const fr: Dict = {
     certTitle: 'Certifications',
     certLead: 'Copies disponibles sur demande.',
     certs: [
-      { name: 'ISO 9001:2015', note: 'Système de management de la qualité', year: '2012', detail: 'Korea Quality Assurance (KQA), n° KQA-Q122708. Périmètre : fabrication d’algues transformées (séchées, grillées et assaisonnées).', valid: '' },
+      { name: 'ISO 9001', note: 'Système de management de la qualité', year: '2012', detail: 'Korea Quality Assurance (KQA), n° KQA-Q122708. Périmètre : fabrication d’algues transformées (séchées, grillées et assaisonnées).', valid: '' },
       { name: 'FSSC 22000', note: 'Système de management de la sécurité des denrées alimentaires (version 6)', year: '2020', detail: 'EUROCERT, n° 00.20.0060. Périmètre : grillage et assaisonnement d’algues grillées et d’algues assaisonnées, conditionnées en PE/PP.', valid: '' },
       { name: 'HACCP', note: 'Analyse des dangers et points critiques pour leur maîtrise', year: '2020', detail: 'Korea Agency of HACCP Accreditation and Services, n° 2020-3-1332. Produit : algues assaisonnées. Points critiques : grillage, détection des métaux, tri optique des corps étrangers.', valid: '' },
       { name: 'Exportateur agréé (par produit)', note: 'Service des douanes coréen — déclarations d’origine au titre des accords commerciaux, dont l’accord UE–Corée', year: '2022', detail: '', valid: '' },
