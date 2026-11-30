@@ -339,11 +339,11 @@
             "zh": "48袋"
           },
           "containerLoad": {
-            "en": "1,385 cartons [확인 필요: 컨테이너 종류]",
-            "fr": "1 385 cartons [확인 필요: 컨테이너 종류]",
-            "ja": "1,385ケース [확인 필요: 컨테이너 종류]",
-            "ko": "1,385박스 [확인 필요: 컨테이너 종류]",
-            "zh": "1,385箱 [확인 필요: 컨테이너 종류]"
+            "en": "40ft HC: 1,385 cartons",
+            "fr": "40 pieds HC : 1 385 cartons",
+            "ja": "40ft HC：1,385ケース",
+            "ko": "40ft HC: 1,385박스",
+            "zh": "40尺高柜：1,385箱"
           },
           "shelfLife": {
             "en": "12 months from manufacture",
