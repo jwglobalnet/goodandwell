@@ -644,13 +644,7 @@
             "ko": "500g",
             "zh": "500克"
           },
-          "perCarton": {
-            "en": "—",
-            "fr": "—",
-            "ja": "—",
-            "ko": "—",
-            "zh": "—"
-          },
+          "perCarton": null,
           "containerLoad": {
             "en": "Same as 50 g",
             "fr": "Identique au 50 g",
@@ -916,7 +910,13 @@
             "ko": "40g",
             "zh": "40克"
           },
-          "netWeight": null,
+          "netWeight": {
+            "en": "40 g",
+            "fr": "40 g",
+            "ja": "40g",
+            "ko": "40g",
+            "zh": "40克"
+          },
           "perCarton": {
             "en": "70 packs",
             "fr": "70 sachets",
@@ -938,45 +938,6 @@
             "ko": "제조일로부터 12개월",
             "zh": "自生产之日起12个月"
           }
-        },
-        {
-          "label": {
-            "en": "100 g",
-            "fr": "100 g",
-            "ja": "100g",
-            "ko": "100g",
-            "zh": "100克"
-          },
-          "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
-        },
-        {
-          "label": {
-            "en": "500 g",
-            "fr": "500 g",
-            "ja": "500g",
-            "ko": "500g",
-            "zh": "500克"
-          },
-          "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
-        },
-        {
-          "label": {
-            "en": "1 kg",
-            "fr": "1 kg",
-            "ja": "1kg",
-            "ko": "1kg",
-            "zh": "1公斤"
-          },
-          "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
         }
       ]
     },
@@ -1050,26 +1011,19 @@
       "variants": [
         {
           "label": {
-            "en": "500 g",
-            "fr": "500 g",
-            "ja": "500g",
-            "ko": "500g",
-            "zh": "500克"
-          },
-          "netWeight": null,
-          "perCarton": null,
-          "containerLoad": null,
-          "shelfLife": null
-        },
-        {
-          "label": {
             "en": "1 kg",
             "fr": "1 kg",
             "ja": "1kg",
             "ko": "1kg",
             "zh": "1公斤"
           },
-          "netWeight": null,
+          "netWeight": {
+            "en": "1 kg",
+            "fr": "1 kg",
+            "ja": "1kg",
+            "ko": "1kg",
+            "zh": "1公斤"
+          },
           "perCarton": {
             "en": "12 jars",
             "fr": "12 pots",
