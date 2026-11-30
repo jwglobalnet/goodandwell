@@ -23,7 +23,7 @@ const others = (await getActiveProducts()).filter((o) => o.data.id !== d.id);
 const sampleHref = `${localize(lang)}?product=${d.id}#contact`;
 const alt = (file: string) => s.roasted.alt[file] ?? loc(d.name, lang);
 // Overview rows come from the product data; a key that exists but is null shows as a placeholder.
-const overview = (['ingredients', 'origin', 'storage', 'packaging'] as const)
+const overview = (['ingredients', 'origin', 'storage', 'packaging', 'moq'] as const)
   .filter((k) => k in d)
   .map((k) => ({ k: p.overviewKeys[k], v: loc(d[k], lang) ?? null }));
 ---

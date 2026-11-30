@@ -423,7 +423,14 @@
         "catalog-2026/seasoned-3p.jpg",
         "catalog-2026/seasoned-12p.jpg",
         "catalog-2026/lifestyle-right.jpg"
-      ]
+      ],
+      "moq": {
+        "en": "12-pack 400 cartons · 3-pack 300 cartons",
+        "fr": "Lot de 12 : 400 cartons · Lot de 3 : 300 cartons",
+        "ja": "12パック 400ケース・3パック 300ケース",
+        "ko": "12봉 400박스 · 3봉 300박스",
+        "zh": "12包装400箱 · 3包装300箱"
+      }
     },
     {
       "id": "seasoned-full-size",
@@ -705,7 +712,14 @@
       },
       "images": [
         "catalog-2026/doljaban.jpg"
-      ]
+      ],
+      "moq": {
+        "en": "300 cartons",
+        "fr": "300 cartons",
+        "ja": "300ケース",
+        "ko": "300박스",
+        "zh": "300箱"
+      }
     },
     {
       "id": "flavored-snack",
