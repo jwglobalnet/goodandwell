@@ -150,7 +150,10 @@ const factoryPhotos = [
   <!-- News -->
   <section id="news" class="py-16 sm:py-24" aria-labelledby="news-title">
     <div class="container-x">
-      <SectionHead id="news-title" eyebrow={s.news.eyebrow} title={s.news.title} />
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <SectionHead id="news-title" eyebrow={s.news.eyebrow} title={s.news.title} />
+        <a href={localize(lang, 'news/')} class="btn btn-outline shrink-0">{s.news.all}</a>
+      </div>
       {news.length === 0 ? (
         <p class="mt-8 text-muted">{s.news.empty}</p>
       ) : (

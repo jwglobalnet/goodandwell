@@ -43,9 +43,9 @@ const label = 'block text-sm font-semibold text-ink';
   <div class="sm:col-span-2">
     <label for={`product-${lang}`} class={label}>{f.product}</label>
     <select id={`product-${lang}`} name="product" class={field} data-product-select>
-      <option value="">{f.productAny}</option>
-      {products.map((p) => <option value={p.data.id}>{loc(p.data.name, lang)}</option>)}
-      <option value="oem">{f.oem}</option>
+      <option value="" data-id="">{f.productAny}</option>
+      {products.map((p) => <option value={loc(p.data.name, lang)} data-id={p.data.id}>{loc(p.data.name, lang)}</option>)}
+      <option value={f.oem} data-id="oem">{f.oem}</option>
     </select>
   </div>
   <div class="sm:col-span-2">
@@ -69,7 +69,8 @@ const label = 'block text-sm font-semibold text-ink';
   // Prefill the product from ?product=<id> (used by "Request a sample" buttons).
   const wanted = new URLSearchParams(location.search).get('product');
   document.querySelectorAll<HTMLSelectElement>('[data-product-select]').forEach((sel) => {
-    if (wanted && [...sel.options].some((o) => o.value === wanted)) sel.value = wanted;
+    const opt = wanted ? [...sel.options].find((o) => o.dataset.id === wanted) : undefined;
+    if (opt) sel.value = opt.value;
   });
 
   // Submit without leaving the page; falls back to a normal POST when JS is off.
