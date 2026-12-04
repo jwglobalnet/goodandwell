@@ -111,7 +111,7 @@ const en = {
   news: {
     eyebrow: 'News',
     title: 'Latest news',
-    empty: 'No news yet.',
+    empty: 'No news yet.', all: 'All news',
   },
   contact: {
     eyebrow: 'Contact',
@@ -340,7 +340,7 @@ const ja: Dict = {
       { k: '月間生産能力', v: '約360万枚' },
     ],
   },
-  news: { eyebrow: 'News', title: 'お知らせ', empty: 'お知らせはまだありません。' },
+  news: { eyebrow: 'News', title: 'お知らせ', empty: 'お知らせはまだありません。', all: 'お知らせ一覧' },
   contact: {
     eyebrow: 'Contact',
     title: 'お見積り・サンプルのご依頼',
@@ -562,7 +562,7 @@ const ko: Dict = {
       { k: '월 생산 능력', v: '약 360만 장' },
     ],
   },
-  news: { eyebrow: 'News', title: '소식', empty: '아직 소식이 없습니다.' },
+  news: { eyebrow: 'News', title: '소식', empty: '아직 소식이 없습니다.', all: '전체 소식' },
   contact: {
     eyebrow: 'Contact',
     title: '견적·샘플 문의',
@@ -783,7 +783,7 @@ const zh: Dict = {
       { k: '月产能', v: '约360万张' },
     ],
   },
-  news: { eyebrow: 'News', title: '新闻', empty: '暂无新闻。' },
+  news: { eyebrow: 'News', title: '新闻', empty: '暂无新闻。', all: '全部新闻' },
   contact: {
     eyebrow: 'Contact',
     title: '询价与索取样品',
@@ -1006,7 +1006,7 @@ const fr: Dict = {
       { k: 'Capacité mensuelle', v: 'Environ 3,6 millions de feuilles' },
     ],
   },
-  news: { eyebrow: 'Actualités', title: 'Actualités', empty: 'Aucune actualité pour le moment.' },
+  news: { eyebrow: 'Actualités', title: 'Actualités', empty: 'Aucune actualité pour le moment.', all: 'Toutes les actualités' },
   contact: {
     eyebrow: 'Contact',
     title: 'Demander un devis ou un échantillon',
