@@ -17,8 +17,9 @@ interface Props {
 }
 const { lang, title, description, path = '' } = Astro.props;
 const s = t(lang);
-const noindex = (import.meta.env.PUBLIC_NOINDEX ?? 'true') !== 'false';
-const site = Astro.site ?? new URL('https://goodandwell.pages.dev');
+// Live site: indexed unless PUBLIC_NOINDEX=true (e.g. on a preview deployment).
+const noindex = import.meta.env.PUBLIC_NOINDEX === 'true';
+const site = Astro.site ?? new URL('https://www.goodandwell.co.kr');
 const canonical = new URL(localize(lang, path), site).href;
 ---
 <!doctype html>

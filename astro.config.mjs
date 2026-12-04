@@ -3,8 +3,7 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  // Test domain. Switch to https://goodandwell.co.kr when the main domain is connected.
-  site: 'https://goodandwell.pages.dev',
+  site: 'https://www.goodandwell.co.kr',
   output: 'static',
   trailingSlash: 'always',
   i18n: {
