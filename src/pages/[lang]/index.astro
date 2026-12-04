@@ -45,18 +45,20 @@ const factoryPhotos = [
   <section class="relative isolate overflow-hidden bg-ink text-white" aria-labelledby="hero-title">
     <div class="absolute inset-0 -z-10">
       {heroVideo ? (
-        <video class="h-full w-full object-cover opacity-[0.22]" autoplay muted loop playsinline preload="auto" poster={heroVideo.poster} aria-hidden="true" data-hero-video>
+        <video class="h-full w-full object-cover opacity-80" autoplay muted loop playsinline preload="auto" poster={heroVideo.poster} aria-hidden="true" data-hero-video>
           {heroVideo.webm && <source src={heroVideo.webm} type="video/webm" />}
           <source src={heroVideo.mp4} type="video/mp4" />
         </video>
       ) : (
-        <Photo name="roasted-sheets.jpg" alt="" class="opacity-25" loading="eager" widths={[800, 1600]} sizes="100vw" />
+        <Photo name="roasted-sheets.jpg" alt="" class="opacity-80" loading="eager" widths={[800, 1600]} sizes="100vw" />
       )}
+      <!-- Scrim: dark behind the text column, lighter on the right so the footage reads clearly. -->
+      <div class="absolute inset-0 bg-ink/70 md:bg-transparent md:bg-gradient-to-r md:from-ink/90 md:via-ink/65 md:to-ink/15" aria-hidden="true"></div>
     </div>
-    <div class="container-x py-20 sm:py-28 lg:py-32">
-      <p class="eyebrow !text-ink-accent">{s.hero.eyebrow}</p>
+    <div class="container-x py-20 [text-shadow:0_1px_3px_rgb(14_27_46/0.55)] sm:py-28 lg:py-32">
+      <p class="eyebrow !text-white">{s.hero.eyebrow}</p>
       <h1 id="hero-title" class="mt-4 max-w-3xl text-3xl font-bold leading-[1.15] sm:text-4xl lg:text-5xl">{s.hero.title}</h1>
-      <p class="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">{s.hero.lead}</p>
+      <p class="mt-5 max-w-2xl text-base leading-relaxed text-white/95 sm:text-lg">{s.hero.lead}</p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
         <a href="#contact" class="btn btn-primary">{s.hero.ctaSample}</a>
         {catalogPdf && (
@@ -176,7 +178,7 @@ const factoryPhotos = [
             <p class="mt-1">{s.contact.person.name}, {s.contact.person.role}</p>
             <p class="text-muted">
               {s.contact.email}: <a class="font-medium text-brand" href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a><br />
-              {s.contact.mobile}: <a class="text-ink" href={`tel:${company.contactMobile.replace(/-/g, '')}`}>{company.contactMobile}</a>
+              {s.contact.mobile}: <a class="text-ink" href={company.whatsappUrl} target="_blank" rel="noopener">{company.whatsapp}</a>
             </p>
           </div>
           <div>
@@ -184,7 +186,7 @@ const factoryPhotos = [
             <p class="mt-1">{s.contact.office.company}</p>
             <p class="text-muted">
               {lang === 'ko' ? company.addressKo : company.address}<br />
-              {s.contact.tel}: {company.tel} · {s.contact.fax}: {company.fax}
+              {s.contact.tel}: {company.whatsapp} · {s.contact.fax}: {company.fax}
             </p>
           </div>
         </div>

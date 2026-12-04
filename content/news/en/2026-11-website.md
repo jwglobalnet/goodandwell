@@ -1,8 +1,8 @@
 ---
-title: Our new website is in testing
-date: 2026-11-12
+title: Our new website is live
+date: 2026-12-04
 lang: en
-summary: Product information and specifications for overseas buyers, starting with roasted seaweed. Spec values are being filled in as they are confirmed.
+summary: Product information and specifications for overseas buyers, in six languages.
 ---
 
-We have opened a test version of the Good&Well website. Product pages and specifications will be updated as values are confirmed by our quality team.
+The new Good&Well website is now live at goodandwell.co.kr, with product specifications, our factory and certifications.

@@ -16,7 +16,7 @@ npm run check    # type check
 - Build command: `npm run build` · Output directory: `dist` · Node 22
 - Environment variables (see `.env.example`):
   - `PUBLIC_WEB3FORMS_KEY` — contact form key. While empty, the form is disabled and shows a placeholder.
-  - `PUBLIC_NOINDEX` — `true` during testing. At launch set `false` and delete `public/_headers`.
+  - `PUBLIC_NOINDEX` — leave unset on the live site. Set `true` only to hide a deployment from search engines.
 
 ## Where things live
 

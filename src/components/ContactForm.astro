@@ -1,5 +1,4 @@
 ---
-import Text from './Text.astro';
 import { t, company, type Lang, loc } from '../i18n/ui';
 import { getActiveProducts } from '../lib/products';
 interface Props { lang: Lang }
@@ -57,8 +56,9 @@ const label = 'block text-sm font-semibold text-ink';
     <button type="submit" class="btn btn-primary shrink-0 whitespace-nowrap" disabled={!ready}>{f.submit}</button>
     {!ready && (
       <p class="text-sm">
-        <Text text={f.notReady} />{' '}
+        {f.notReady}{' '}
         <a class="font-semibold text-brand" href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a>
+        <span class="text-muted"> · WhatsApp </span><a class="font-semibold text-brand" href={company.whatsappUrl} target="_blank" rel="noopener">{company.whatsapp}</a>
       </p>
     )}
     <p class="text-sm" role="status" aria-live="polite" data-form-status></p>
